@@ -1,0 +1,15 @@
+{
+    "ticket_id": "bd5f9198-647d-4893-ad3d-886c2f4e3e33",
+    "original_customer_message": "My account has been suspended without giving any prior notice. Can you check whether it is system generated or any other sort of glitch?",
+    "ai_analysis": {
+        "category": "Account Suspension",
+        "priority": "High",
+        "sentiment": "Negative",
+        "summary": "Account suspended without prior notice",
+        "suggested_response": "I apologize for the inconvenience. Can you please provide more information about your account suspension so we can investigate and assist you?",
+        "requires_human_review": true,
+        "confidence": 0.8
+    },
+    "timestamp": "2026-12-16T23:50:28.181764",
+    "human_review_flag": true
+}

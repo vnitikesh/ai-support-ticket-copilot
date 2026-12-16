@@ -1,0 +1,15 @@
+{
+    "ticket_id": "7e136872-2e4b-4aa4-91ea-a6044e02b858",
+    "original_customer_message": "I bought a bulb last week and it looses its brightness within a week. I asked seller for replacement, but he is refusing to replace it and ignoring my message.",
+    "ai_analysis": {
+        "category": "Product Quality",
+        "priority": "High",
+        "sentiment": "Negative",
+        "summary": "Bulb loses brightness after a week, seller refuses replacement.",
+        "suggested_response": "We apologize for the inconvenience. Can you please provide your order number so we can look into this further and assist you with a replacement or a refund?",
+        "requires_human_review": false,
+        "confidence": 0.9
+    },
+    "timestamp": "2026-12-16T23:24:28.802923",
+    "human_review_flag": false
+}

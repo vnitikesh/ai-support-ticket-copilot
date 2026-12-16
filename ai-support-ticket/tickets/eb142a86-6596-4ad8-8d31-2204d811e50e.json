@@ -1,0 +1,15 @@
+{
+    "ticket_id": "eb142a86-6596-4ad8-8d31-2204d811e50e",
+    "original_customer_message": "I bought 10 pieces of t-shirts at wholesale price, most of them are damaged and having threading issues. I am looking to return these items and looking for refund.",
+    "ai_analysis": {
+        "category": "Product Quality",
+        "priority": "High",
+        "sentiment": "Negative",
+        "summary": "Damaged and defective t-shirts, requesting refund.",
+        "suggested_response": "We apologize for the inconvenience caused by the damaged and defective t-shirts. Please allow us to assist you with returning the items and processing a refund.",
+        "requires_human_review": false,
+        "confidence": 0.9
+    },
+    "timestamp": "2026-12-16T23:31:49.670495",
+    "human_review_flag": false
+}

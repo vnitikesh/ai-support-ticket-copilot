@@ -1,0 +1,15 @@
+{
+    "ticket_id": "3a200885-4719-475a-a26f-0eae30600440",
+    "original_customer_message": "I purchased a laptop last week. It stopped working after two days. The seller is refusing to replace it. I want my money back immediately.",
+    "ai_analysis": {
+        "category": "Refund",
+        "priority": "High",
+        "sentiment": "Negative",
+        "summary": "Laptop stopped working and seller refusing to replace or refund.",
+        "suggested_response": "We apologize for the inconvenience this has caused. Can you please provide us with your order number so we can look into this further and assist you with a refund?",
+        "requires_human_review": false,
+        "confidence": 0.9
+    },
+    "timestamp": "2026-12-16T23:35:20.193772",
+    "human_review_flag": false
+}
